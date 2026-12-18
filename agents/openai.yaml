@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edição de fotos"
+  short_description: "Seleção, correção de cor, luz e retoque fotográfico"
+  default_prompt: "Use $edicao-de-fotos para selecionar os melhores momentos e corrigir luz e cor preservando os originais."
